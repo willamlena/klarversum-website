@@ -663,3 +663,24 @@ details p + p { margin-top: -6px; }
 /* Qualifikationen: nicht fett, Erklärzeile eng an die Hauptzeile */
 .fact-list strong { font-weight: inherit; line-height: 1.35; }
 .fact-list span { margin-top: 0; line-height: 1.35; }
+
+/* Themen-Kästchen: kleine Zeile mit den Schularten unter dem Titel */
+.level-schools { margin: 6px 0 14px; font-size: 13px; line-height: 1.45; color: var(--muted); }
+.level-card-neu { grid-row: span 5; }
+.level-card-neu .level-schools { align-self: start; }
+
+/* Schularten: nicht mehr in den Kästchen, sondern als ruhige Zeile darunter */
+.level-card-neu { grid-row: span 4; }
+.schools-note { max-width: 760px; margin: 40px auto 0; text-align: center; }
+.schools-note .label { margin-bottom: 10px; }
+.schools-note p:last-child { margin: 0; font-size: 14px; line-height: 1.8; color: var(--muted); }
+@media (max-width: 720px) { .schools-note { margin-top: 28px; } .schools-note p:last-child { font-size: 13px; } }
+
+/* Schularten wieder in den Kästchen */
+.level-card-neu { grid-row: span 5; }
+
+/* Schularten wieder als Zeile unter den Kästchen */
+.level-card-neu { grid-row: span 4; }
+
+/* Premium: Zwischenzeile „Zusätzlich, außerhalb der Nachhilfestunde“ */
+.price-card li.price-extra { padding-top: 18px; font-size: 11px; font-weight: 500; letter-spacing: .16em; text-transform: uppercase; color: var(--muted); }
