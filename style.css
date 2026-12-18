@@ -684,3 +684,30 @@ details p + p { margin-top: -6px; }
 
 /* Premium: Zwischenzeile „Zusätzlich, außerhalb der Nachhilfestunde“ */
 .price-card li.price-extra { padding-top: 18px; font-size: 11px; font-weight: 500; letter-spacing: .16em; text-transform: uppercase; color: var(--muted); }
+
+/* Fachseiten mit Kopfbild („Grüne Bühne“): alles im ersten Bildschirm */
+.kv { position: relative; display: grid; grid-template-columns: 1fr; min-height: calc(100svh - 108px); padding: 0; overflow: hidden; background: #2c352e; color: var(--white); }
+.kv-text { position: relative; z-index: 2; display: flex; flex-direction: column; justify-content: center; max-width: 680px; box-sizing: content-box;
+  padding: 48px 24px 48px max(24px, calc((100vw - 1180px) / 2)); }
+.kv-text .crumbs { margin-bottom: 26px; }
+.kv-text .lead { max-width: 34em; margin: 0; }
+.kv-cta { display: flex; flex-wrap: wrap; align-items: center; gap: 18px 32px; margin-top: 32px; }
+.kv-cta .hero-wa-block { margin: 0; }
+.kv-media { position: absolute; inset: 0; overflow: hidden; }
+.kv-media img { width: 100%; height: 100%; object-fit: cover; display: block; transform: scaleX(-1); filter: saturate(.55) brightness(.9) contrast(1.02); }
+.kv-media::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(37,45,39,.97) 0%, rgba(37,45,39,.94) 42%, rgba(37,45,39,.55) 62%, rgba(37,45,39,.1) 85%); }
+.kv .subj-word { font-size: clamp(2.6rem, 5vw, 4.4rem); color: var(--white); }
+.kv .subj-claim { color: var(--white); }
+.kv .subj-claim em { color: rgba(251,250,247,.65); }
+.kv .crumbs, .kv .crumbs a, .kv .label, .kv .lead, .kv .wa-label { color: rgba(251,250,247,.72); }
+.kv .crumbs [aria-current] { color: var(--white); }
+.kv .btn { background: var(--white); color: var(--ink); border-color: var(--white); }
+.kv .wa-number a, .kv .copy-btn { color: rgba(251,250,247,.85); }
+.kv .copy-btn svg { stroke: currentColor; }
+@media (max-width: 860px) {
+  .kv .crumbs { display: none; }
+  .kv-cta { margin-top: 24px; gap: 16px; }
+  .kv-media::after { background: linear-gradient(180deg, rgba(37,45,39,.15) 0%, rgba(37,45,39,.55) 16%, rgba(37,45,39,.94) 30%, rgba(37,45,39,.97) 100%); }
+  .kv-media img { object-position: 0% 0%; height: 230px; }
+  .kv-text { padding: 150px 22px 40px; }
+}
