@@ -711,3 +711,7 @@ details p + p { margin-top: -6px; }
   .kv-media img { object-position: 0% 0%; height: 230px; }
   .kv-text { padding: 150px 22px 40px; }
 }
+
+/* Preise: nur noch ein Paket (35 €) + Spalte mit 10er-Block und Intensivtraining */
+.pricing-2 { grid-template-columns: repeat(2, 1fr); max-width: 880px; margin-inline: auto; }
+@media (max-width: 980px) { .pricing-2 { grid-template-columns: 1fr; max-width: 540px; } }
